@@ -13,7 +13,7 @@ This account reserves the `@TrueRealRaven` handle to match my Hugging Face, X, Y
 - **LinkedIn:** [linkedin.com](https://linkedin.com/in/sonja-poell)
 
 
-## 🐦‍⬛ Contribution Graph 👾
+## 🐦‍⬛ Contribution Graph 👾 RealRaven 🖤
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealRaven/RealRaven/output/galaga-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RealRaven/RealRaven/output/galaga-contribution-graph.svg">
