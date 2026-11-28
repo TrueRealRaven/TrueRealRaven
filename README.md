@@ -9,7 +9,7 @@ This account reserves the `@TrueRealRaven` handle to match my Hugging Face, X, Y
 - **Hugging Face:** [huggingface.co/TrueRealRaven](https://huggingface.co/TrueRealRaven)
 - **X (Twitter):** [x.com/TrueRealRaven](https://x.com/TrueRealRaven)
 - **YouTube:** [youtube.com/TrueRealRaven](https://www.youtube.com/@TrueRealRaven)
-- **Kick:** [kick.com/TrueRealRaven](https://kick.com/truerealraven)
+- **Kick:** [kick.com/@TrueRealRaven](https://kick.com/truerealraven)
 - **LinkedIn:** [linkedin.com](https://linkedin.com/in/sonja-poell)
 
 
